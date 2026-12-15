@@ -39,10 +39,15 @@ Birinchi ishga tushirishda `vazifalar.db` o'zi yaratiladi. Uni **DB Browser for 
 
 ## Men nimani o'rgandim
 
-- SQLite bazaga yozishning 4 qadami: `connect` -> `cursor.execute` -> `commit` -> `close`.
-- `UPDATE` va `DELETE` da `WHERE` yozmasam, jadvaldagi **hamma** qator o'zgarib yoki o'chib ketadi.
-- SQL ga qiymatni `?` orqali berish xavfsizroq (SQL injection bo'lmaydi).
-- `try/except ValueError` yordamida `int()` xatosini ushlab, dasturni yiqilishdan saqlash.
-- `while True` va `break` bilan menyu yasash.
-- Git: `git init`, `.gitignore`, har bir ish uchun alohida commit va GitHub'ga `push`.
-- AI bilan ishlaganda `CLAUDE.md` ga qoidalar yozib, uni boshqarish.
+- Bazaga biror narsa yozish uchun har safar 4 ta qadam kerakligini bildim: avval ulanaman (`connect`),
+  keyin buyruqni bajaraman (`execute`), saqlayman (`commit`) va oxirida yopaman (`close`).
+  `commit` ni unutsam, ma'lumot saqlanmay qoladi.
+- `DELETE` yoki `UPDATE` da `WHERE` yozmasam, bitta vazifa emas, hamma vazifa o'chib ketadi.
+  Shuning uchun doim `WHERE id = ?` yozaman.
+- Qiymatlarni SQL ichiga to'g'ridan-to'g'ri qo'shib yozmasdan, `?` orqali berish xavfsizroq ekan.
+- Foydalanuvchi raqam o'rniga harf yozsa, `int()` xato beradi va dastur yopilib qoladi.
+  Buni `try/except` bilan ushlab, qayta so'rashni o'rgandim.
+- `while True` sikli bilan menyu yasash va `break` bilan undan chiqishni tushundim.
+- Git'da har bir ishni alohida commit qilish keyin nima o'zgarganini ko'rishga yordam beradi.
+  `.gitignore` ga `*.db` yozib, bazani GitHub'ga yuklamaslikni o'rgandim.
+- AI'ga `CLAUDE.md` orqali qoida bersam, u kodni men xohlagandek yozadi.
